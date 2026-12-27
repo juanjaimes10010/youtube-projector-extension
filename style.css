@@ -1,0 +1,21 @@
+@import url('./styles/globals.css');
+@import url('./styles/header.css');
+@import url('./styles/main.css');
+@import url('./styles/footer.css');
+@import url('./styles/popover.css');
+@import url('./styles/tooltip.css');
+
+/* body */
+body {
+    display: flex;
+    flex-direction: column;
+    color: var(--clr);
+    background-color: var(--bg);
+}
+
+
+/* main */
+main {
+    min-height: 0;
+    flex: 1;
+}

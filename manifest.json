@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Projector",
+  "short_name": "YT Projector",
+  "version": "1.0.0",
+  "description": "Full page YouTube projector",
+  "minimum_chrome_version": "114",
+
+  "permissions": [
+    "tabs",
+    "scripting",
+    "storage",
+    "system.display"
+  ],
+  "host_permissions": [
+    "https://www.youtube.com/*"
+  ],
+  "action": {
+    "default_title": "Open YouTube Remote"
+
+  },
+  "background": {
+    "service_worker": "background/background.js",
+    "type": "module"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Y",
+        "mac": "Alt+Y"
+      },
+      "description": "Open YouTube Remote"
+    },
+    "toggle-play": {
+      "suggested_key": {
+        "default": "Alt+P",
+        "mac": "Alt+P"
+      },
+      "description": "Play or pause YouTube"
+    }
+  }
+}
