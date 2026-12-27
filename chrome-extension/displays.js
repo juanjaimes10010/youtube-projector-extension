@@ -1,4 +1,4 @@
-import { to } from "../utils/async.js";
+import { to } from "./utils/async.js";
 
 export const getDisplaysFromChrome = async () => {
     const [error, displays]= await to(chrome.system.display.getInfo())
